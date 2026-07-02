@@ -1,0 +1,6 @@
+export { Hero } from './hero'
+export { FeaturedProjects } from './projects'
+export { HeroPlaceholder } from './HeroPlaceholder'
+export { ProjectsPlaceholder } from './ProjectsPlaceholder'
+export { AboutPlaceholder } from './AboutPlaceholder'
+export { ContactPlaceholder } from './ContactPlaceholder'
